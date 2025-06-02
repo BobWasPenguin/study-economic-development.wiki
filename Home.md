@@ -1,1 +1,1 @@
-Welcome to the study-economic-development wiki!
+Go to #DevBlog for interesting stories during the Website development (From: Juan aka.. Bob)
